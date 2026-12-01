@@ -37,6 +37,9 @@ DOMAIN,api.wmpvp.com
 DOMAIN,api.vip.miui.com
 
 # SOURCE: 小红书.yaml
+DOMAIN-SUFFIX,rednote.com
+DOMAIN-KEYWORD,rednote
+DOMAIN-SUFFIX,rnote.com
 DOMAIN-SUFFIX,xiaohongshu.com
 DOMAIN-KEYWORD,xiaohongshu
 
